@@ -1,4 +1,4 @@
-To start contributing to this project, follow these steps to set up your local development environment:
+## Setting up a development environment
 
 0. Make an account on github
 1. Using github, make a fork of this repository (got to github.com/HarleyCommons/commonssite and click on 'Fork')
@@ -17,5 +17,9 @@ To start contributing to this project, follow these steps to set up your local d
 		alias djenv='source ~/.virtualenv/Django/bin/activate'
 
 Now run `source ~/.bashrc`, and you should be able to start our new Django environment just by typing `djenv`
+
+__One last thing__ is that there are two configuration files, `sql_creds.txt` and `private.py`, which are required to run the server, but aren't provided on github for security reasons. Contact 'rlange at harleyschool dot org' for more info or to get the required files
+
+## Contributing 
 
 To submit your changes, go to github.com/HarleySchool/commonssite and click on 'Pull Request'

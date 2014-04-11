@@ -6,8 +6,8 @@
 3. From the command-line, navigate to "~/code" and run `git clone git@github.com:your-user-name/commonssite.git`
 4. (if you don't have it already, install [Python](https://www.python.org/download/) and [pip](http://www.pip-installer.org/en/latest/installing.html). You can check if you have them by running `which python` and `which pip` from the command line).
 5. Download and install [virtualenv](http://virtualenv.org) with pip by running `sudo pip install virtualenv` (if you aren't an administrator on your computer, install it locally with `pip install virtualenv --user`)
-6. Make a directory "~/.virtualenv". Go there in the command line and run `virtualenv --system-site-packages Django` (if you installed virtualenv with `--user`, you may need to find where it is first.. on my machine it was "~/.local/bin/virtualenv")
-7. Open the file "~/.virtualenv/Django/bin/activate" with your editor of choice. In the blank space after "export PATH", add the following:
+6. Make a directory "/your/username/.virtualenv". Go there in the command line and run `virtualenv --system-site-packages Django` (if you installed virtualenv with `--user`, you may need to find where it is first.. on my machine it was "/your/username/.local/bin/virtualenv")
+7. Open the file "/your/username/.virtualenv/Django/bin/activate" with your editor of choice. In the blank space after "export PATH", add the following:
 
 		export PYTHONPATH="~/code:$PYTHONPATH"
 		export DJANGO_SETTINGS_MODULE="commonssite.server.webapp.settings"

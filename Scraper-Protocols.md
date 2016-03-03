@@ -27,10 +27,10 @@ To query data, __POST__ to `10.1.6.200:80/servlet/MIMEReceiveServlet' with the b
 	<Packet>
 		<Command>getRequest</Command>
 		<DatabaseManager>
-			<Mnet Group="1" Bulk="*" EnergyControl="*" SetbackControl="*" ScheduleAvail="*" />
-			<Mnet Group="2" Bulk="*" EnergyControl="*" SetbackControl="*" ScheduleAvail="*" />
+			<Mnet Group="1" Bulk="*" />
+			<Mnet Group="2" Bulk="*" />
 			...
-			<Mnet Group="15" Bulk="*" EnergyControl="*" SetbackControl="*" ScheduleAvail="*" />
+			<Mnet Group="15" Bulk="*" />
 		</DatabaseManager>
 	</Packet>
 
